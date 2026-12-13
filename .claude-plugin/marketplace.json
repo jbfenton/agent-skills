@@ -1,0 +1,21 @@
+{
+  "name": "agent-skills",
+  "owner": {
+    "name": "jbfenton"
+  },
+  "metadata": {
+    "description": "Personal agent skills",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "agent-skills",
+      "description": "Personal agent skills",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/visual-direction"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+# Third-party skill repos and our notes on them: local study material, not committed.
+/references/
+.DS_Store
+node_modules/
+
+# Local agent instructions, not committed.
+/AGENTS.md
+/CLAUDE.md
