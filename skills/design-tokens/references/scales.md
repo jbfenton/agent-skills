@@ -39,6 +39,7 @@ Three to five levels, each a shadow that matches its theme. Light themes use sof
 - Durations: `fast` (about 100–150ms, hover and press), `base` (about 200–250ms, small transitions), `slow` (about 300–400ms, entering panels and dialogs).
 - Easings: an `ease-out` curve for elements entering, an `ease-in` curve for elements leaving, and one standard curve for state changes.
 - Reduced motion: point the duration tokens at near-zero values under `prefers-reduced-motion: reduce` (see `theming.md`).
+- How motion uses these tokens (purpose, choreography, view transitions) belongs to the `ui-motion` skill.
 
 ## Z-index
 

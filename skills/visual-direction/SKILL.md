@@ -15,6 +15,7 @@ Read `DESIGN.md` at the project root if there is one. If it doesn't follow the t
 
 - **Extend:** a new section, component or state inside an existing look. Inherit the look and resolve only content, hierarchy and states. Go to step 7.
 - **Refine:** improve an existing look. Keep its identity, its copy, and everything outside the scope of the request. Read `references/adjustments.md`, name the adjustment the request calls for, and go to step 7.
+- **Tweak:** the user points at one element (a selection, a screenshot with a mark, "this button") and asks for a visual change. Find the exact element and the file and line that own it, and match the scope the user gave: one card means one card, unless they say all of them. Change only the styles or markup that produce the asked-for result, keeping the element's behavior, accessibility attributes, responsive rules and token usage. Capture that element before and after at 390px and 1440px into `.design-review/tweak/`, and confirm nothing else on the page moved (with no browser tool, stop and ask as step 8 says), and tell the user to add `.design-review/` to `.gitignore`. Then stop; steps 2–9 don't apply. When several tweaks arrive together, handle each one on its own; if two target the same element, the later one wins.
 - **New or redesign:** choose a look. On a redesign, keep the product's facts, content and function, and use the old look to learn about the subject, not as something to preserve.
 
 No `DESIGN.md` doesn't mean a blank slate. If the code already shows a consistent look, treat it as established: extend or refine it, and record it in step 9.
@@ -142,5 +143,6 @@ The final reply is the evidence. It contains:
 - the review's verdict, with its craft-floor table
 - the invented facts the user should replace
 - whether `DESIGN.md` was written or updated
+- for a Tweak, only the element changed, its file, and the before and after captures
 
-A run without captures and a verdict isn't finished.
+A run without captures and a verdict isn't finished; a Tweak needs only its captures.

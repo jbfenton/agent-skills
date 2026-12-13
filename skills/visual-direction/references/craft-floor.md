@@ -20,12 +20,14 @@ These are the mechanical checks every surface passes before it's done, whatever 
 
 - Every interactive state is designed rather than left to browser defaults: hover, focus, pressed, disabled, loading, error, empty.
 - Keyboard focus is visible on every interactive element.
-- Touch targets are at least 44×44px on touch layouts.
+- Touch targets are at least 24×24px with spacing, and primary touch controls 44×44px.
 - Controls work: no dead links or buttons in the delivered surface.
 
 ## Responsiveness and motion
 
-- The layout holds from 360px to 1440px+, with no horizontal scroll and no zoom lock.
+For building and proving these, use the `responsive-layout` and `ui-motion` skills.
+
+- The layout holds from 320px to 1440px+, with no horizontal scroll and no zoom lock.
 - `prefers-reduced-motion` is respected, and content is visible without waiting for any animation.
 - Animations use transform and opacity (and filter, clip-path or mask where smooth). Easing decelerates into place, never linear.
 
