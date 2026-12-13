@@ -4,8 +4,6 @@ Personal agent skills. Each skill is a folder under `skills/` with a `SKILL.md`,
 
 ## Install
 
-Replace `<owner>` with the GitHub account once the repo is pushed.
-
 **Global** installs a skill for every project on your machine. **Project** installs it into one repository only.
 
 ### Recommended: clone and link
@@ -13,7 +11,7 @@ Replace `<owner>` with the GitHub account once the repo is pushed.
 Clone the repo once and symlink its skills into each tool's skills folder. The links point at the clone, so a `git pull` updates every tool at once.
 
 ```bash
-git clone https://github.com/<owner>/agent-skills.git ~/agent-skills
+git clone https://github.com/jbfenton/agent-skills.git ~/agent-skills
 cd ~/agent-skills
 ./scripts/link-skills.sh                    # global, every tool
 ./scripts/link-skills.sh --project <path>   # one project, every tool
@@ -39,7 +37,7 @@ These routes install a **copy**. Nothing changes until you run an update, but yo
 **Skills CLI.** Use the `--agent` value from the table with `-a`. Add `-g` for global, or run from the project root for a project install:
 
 ```bash
-npx skills add <owner>/agent-skills -g -a claude-code opencode codex cursor antigravity
+npx skills add jbfenton/agent-skills -g -a claude-code opencode codex cursor antigravity
 ```
 
 A project install also writes `skills-lock.json`. Commit it so collaborators can restore the skills with `npx skills install`.
@@ -47,7 +45,7 @@ A project install also writes `skills-lock.json`. Commit it so collaborators can
 **Claude Code plugin:**
 
 ```bash
-claude plugin marketplace add <owner>/agent-skills
+claude plugin marketplace add jbfenton/agent-skills
 claude plugin install agent-skills@agent-skills --scope user      # or --scope project
 ```
 
