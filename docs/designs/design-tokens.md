@@ -154,7 +154,7 @@ skills/design-tokens/
 ## Out of scope
 
 - Choosing the look (`visual-direction`).
-- Component APIs: variants, compound components, polymorphism (a later component-architecture skill).
+- Component APIs: variants, compound components, polymorphism (`ui-components`).
 - Multi-platform output to iOS and Android, and design-tool sync, unless the project already has a pipeline. Then the skill extends that pipeline instead of replacing it.
 - Rebuilding a third-party site's components or page layouts. Extract captures its tokens (the look and feel), not its markup.
 
@@ -163,7 +163,7 @@ skills/design-tokens/
 All taken as recommended on 2026-12-13, with the name `design-tokens` and the Extract branch kept (9).
 
 1. **Name.** `design-tokens` (recommended) or `design-system`. "Tokens" names exactly what the skill produces. "Design system" suggests a component library, which is out of scope.
-2. **Component layer depth.** Stop at component tokens plus the rule "components consume roles" (recommended). The alternative is to also cover variant APIs such as CVA here. That would overlap the component-architecture skill and roughly double this one.
+2. **Component layer depth.** Stop at component tokens plus the rule "components consume roles" (recommended). The alternative is to also cover variant APIs such as CVA here. That would overlap the `ui-components` skill and roughly double this one.
 3. **Supported targets.** Tailwind v4 and plain CSS custom properties as first-class targets, with v3 only as a mapping note (recommended). JSON token formats and Style Dictionary would be supported only when the project already uses them.
 4. **Source of truth with `visual-direction`.** Values live only in the token file, and `DESIGN.md` gains a Tokens section that points to it (recommended). The `DESIGN.md` palette keeps its hex values as the intent behind the tokens. If they ever disagree, the code wins and `DESIGN.md` gets updated. The alternative is to drop hex values from `DESIGN.md` once tokens exist.
 5. **Link back from `visual-direction`.** Add one line to its step 7: "If the project has no token system, set one up with `design-tokens` first" (recommended). That way a new look lands as tokens rather than as hardcoded values.

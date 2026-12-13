@@ -15,6 +15,7 @@
       "strict": false,
       "skills": [
         "./skills/design-tokens",
+        "./skills/ui-components",
         "./skills/visual-direction"
       ]
     }
