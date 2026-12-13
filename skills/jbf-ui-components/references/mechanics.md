@@ -75,17 +75,17 @@ Define every component at the top level of a module. A component defined inside 
 
 Keys in lists come from the data's identity (`invoice.id`), never the array index, when items can be reordered, inserted or removed.
 
-## Vue and Svelte
+## Vue, Svelte and React Native
 
-The same contracts, in each framework's terms:
+The same contracts, in each framework's terms. For React Native screens, behaviour and platform rules come from `jbf-mobile-ui`:
 
-| Pattern | React | Vue 3 | Svelte 5 |
-|---|---|---|---|
-| Default content | `children` | default slot | `children` snippet |
-| Named regions | slot props | named slots | snippet props |
-| Render function | function prop | scoped slot | snippet with parameters |
-| Compound context | `createContext` / `use` | `provide` / `inject` | `setContext` / `getContext` |
-| Controlled value | `value` + `onValueChange` | `v-model` (`defineModel`) | `bind:value` (`$bindable`) |
-| Pass props through | spread `...props` | attribute fallthrough (automatic) | spread `{...rest}` |
-| Expose the element | `ref` prop | `defineExpose` / template ref | `bind:this` |
-| Variant map | `cva` | `cva` | `cva` |
+| Pattern | React | Vue 3 | Svelte 5 | React Native |
+|---|---|---|---|---|
+| Default content | `children` | default slot | `children` snippet | `children` |
+| Named regions | slot props | named slots | snippet props | slot props |
+| Render function | function prop | scoped slot | snippet with parameters | function prop (`renderItem` for lists) |
+| Compound context | `createContext` / `use` | `provide` / `inject` | `setContext` / `getContext` | `createContext` / `use` |
+| Controlled value | `value` + `onValueChange` | `v-model` (`defineModel`) | `bind:value` (`$bindable`) | `value` + `onValueChange` |
+| Pass props through | spread `...props` | attribute fallthrough (automatic) | spread `{...rest}` | spread `...props` onto the `View` or `Pressable` |
+| Expose the element | `ref` prop | `defineExpose` / template ref | `bind:this` | `ref` prop |
+| Variant map | `cva` | `cva` | `cva` | a typed map of style objects from the theme, or `cva` with NativeWind |

@@ -38,6 +38,7 @@ The stack decides:
 | Tailwind v3 | CSS custom properties, referenced from `tailwind.config.*` |
 | No Tailwind | CSS custom properties in one tokens stylesheet |
 | Existing JSON pipeline | The existing JSON format; add to it and rebuild |
+| React Native | A typed theme object in TypeScript, or NativeWind's theme when the project uses it (`references/react-native.md`) |
 
 Use OKLCH for new color values unless the project already uses another format.
 

@@ -14,6 +14,8 @@
       "source": "./",
       "strict": false,
       "skills": [
+        "./skills/jbf-mobile-app",
+        "./skills/jbf-mobile-ui",
         "./skills/jbf-ui-audit",
         "./skills/jbf-ui-components",
         "./skills/jbf-ui-data",
