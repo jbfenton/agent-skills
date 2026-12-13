@@ -14,7 +14,9 @@
       "source": "./",
       "strict": false,
       "skills": [
+        "./skills/app-data",
         "./skills/design-tokens",
+        "./skills/react-performance",
         "./skills/ui-components",
         "./skills/visual-direction"
       ]

@@ -57,7 +57,7 @@ Split a context in two when one half changes often and the other rarely, so part
 
 ## Server data
 
-Data loaded from the server belongs to the project's data layer: server components, React Query, SWR, a loader. Components receive it as props or read it through that layer's hooks. Copying it into local state creates a second copy that goes stale.
+Data loaded from the server belongs to the project's data layer: server components, React Query, SWR, a loader. Components receive it as props or read it through that layer's hooks. Copying it into local state creates a second copy that goes stale. Where that data comes from, how it's cached and how it's changed belong to the `app-data` skill.
 
 ## URL and form state
 
