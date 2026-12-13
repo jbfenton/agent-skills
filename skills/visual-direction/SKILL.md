@@ -76,7 +76,7 @@ If the user said to go ahead without check-ins, or you're running unattended, bu
 
 ## 7. Build
 
-Build in the project's own stack, with its components, tokens and conventions. Commit fully to the chosen direction: every control, from navigation to form fields, is built in its language.
+Build in the project's own stack, with its components, tokens and conventions. If the project has no token system, set one up with the `design-tokens` skill first, so the look lands as tokens rather than hardcoded values. Commit fully to the chosen direction: every control, from navigation to form fields, is built in its language.
 
 Use real content throughout: the product's own names, numbers and copy. Where the brief leaves gaps, write the content at production quality and list every invented fact so the user can replace it. Read `references/copy.md` before writing interface text, and `references/imagery.md` before placing any picture.
 
@@ -128,6 +128,9 @@ Strategy: <restrained | committed | full | drenched>
 
 ## Rules
 - <lasting decisions specific to this look>
+
+## Tokens
+<optional: written and maintained by the design-tokens skill; leave it as it is>
 ```
 
 ## Done
