@@ -14,14 +14,14 @@
       "source": "./",
       "strict": false,
       "skills": [
-        "./skills/app-data",
-        "./skills/design-tokens",
-        "./skills/react-performance",
-        "./skills/responsive-layout",
-        "./skills/ui-audit",
-        "./skills/ui-components",
-        "./skills/ui-motion",
-        "./skills/visual-direction"
+        "./skills/jbf-ui-audit",
+        "./skills/jbf-ui-components",
+        "./skills/jbf-ui-data",
+        "./skills/jbf-ui-direction",
+        "./skills/jbf-ui-layout",
+        "./skills/jbf-ui-motion",
+        "./skills/jbf-ui-performance",
+        "./skills/jbf-ui-tokens"
       ]
     }
   ]

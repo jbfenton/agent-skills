@@ -1,5 +1,7 @@
 # Design: `design-tokens` skill
 
+Renamed on 2026-12-14: `design-tokens` is now `jbf-ui-tokens`. This doc keeps the names used when it was written.
+
 Status: built in `skills/design-tokens/` (2026-12-13).
 
 ## Job

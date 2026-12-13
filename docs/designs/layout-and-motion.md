@@ -1,5 +1,7 @@
 # Design: layout and motion skills
 
+Renamed on 2026-12-14: `responsive-layout` is now `jbf-ui-layout`, `ui-motion` is now `jbf-ui-motion`. This doc keeps the names used when it was written.
+
 Status: built in `skills/responsive-layout/` and `skills/ui-motion/`, with a Tweak request type added to `visual-direction` (2026-12-13). React `<ViewTransition>` and Next.js support checked against the official React and Next.js docs that day.
 
 This covers how a UI adapts to the space it gets and how it moves. It proposes **two skills**, `responsive-layout` and `ui-motion`, plus a small addition to `visual-direction` for targeted edits.

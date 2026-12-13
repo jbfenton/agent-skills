@@ -1,5 +1,7 @@
 # Design: data, state and performance skills (React and Next.js)
 
+Renamed on 2026-12-14: `app-data` is now `jbf-ui-data`, `react-performance` is now `jbf-ui-performance`. This doc keeps the names used when it was written.
+
 Status: built in `skills/app-data/` and `skills/react-performance/` (2026-12-13). Next.js 16 caching and mutation APIs checked against the official docs that day.
 
 This covers what was left out of `ui-components`: where data and state live across an app, how Next.js loads, caches and changes data, and how to make a React app fast. It proposes **two skills**, `app-data` and `react-performance`, because they are reached in different moments: one while building a feature, the other when something is slow.

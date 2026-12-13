@@ -243,7 +243,7 @@ points_into_repo() {
 link_skill() {
   local dir="$1" target="$2"
   local name link
-  name="$(basename "$dir")"      # the skill's name, e.g. visual-direction
+  name="$(basename "$dir")"      # the skill's name, e.g. jbf-ui-direction
   link="$target/$name"           # where its shortcut goes
 
   # SAFETY CHECK 1: if something already exists there and it's NOT a shortcut

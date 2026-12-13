@@ -1,5 +1,7 @@
 # Design: UI audit skill (accessibility and interface review)
 
+Renamed on 2026-12-14: `ui-audit` is now `jbf-ui-audit`. This doc keeps the names used when it was written.
+
 Status: built in `skills/ui-audit/` (2026-12-14).
 
 This covers checking an existing UI: does it meet WCAG 2.2 AA, and does it follow the interface details that make a product feel solid (forms, focus, touch, content handling, theming, locale). It proposes **one skill**, `ui-audit`, which finds problems, ranks them, and fixes them through the skill that owns each area.

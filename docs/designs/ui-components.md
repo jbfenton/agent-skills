@@ -1,5 +1,7 @@
 # Design: `ui-components` skill
 
+Renamed on 2026-12-14: `ui-components` is now `jbf-ui-components`. This doc keeps the names used when it was written.
+
 Status: built in `skills/ui-components/` (2026-12-13).
 
 ## Job

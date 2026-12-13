@@ -59,6 +59,15 @@ claude plugin install agent-skills@agent-skills --scope user      # or --scope p
 
 ## Adding a skill
 
-1. Create `skills/<name>/SKILL.md` with `name` and `description` frontmatter.
+Skill names follow `jbf-<area>-<name>`, so they sort together and don't clash with skills installed from elsewhere:
+
+| Area | Prefix | Covers |
+|---|---|---|
+| Frontend | `jbf-ui-` | Web UI: direction, tokens, components, data, performance, layout, motion, audit |
+| Mobile | `jbf-mobile-` | React Native and Expo apps |
+
+Later areas (backend, infrastructure) get their own prefix in the same shape.
+
+1. Create `skills/jbf-<area>-<name>/SKILL.md` with `name` (the same as the folder) and `description` frontmatter.
 2. Add `./skills/<name>` to `plugins[0].skills` in `.claude-plugin/marketplace.json`.
 3. Run `./scripts/link-skills.sh` so the new skill is linked into every tool.

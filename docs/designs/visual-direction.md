@@ -1,5 +1,7 @@
 # Design: `visual-direction` skill
 
+Renamed on 2026-12-14: `visual-direction` is now `jbf-ui-direction`. This doc keeps the names used when it was written.
+
 Status: built in `skills/visual-direction/` (2026-12-13).
 
 ## Job
