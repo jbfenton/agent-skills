@@ -21,7 +21,7 @@ Load custom fonts at build time with the `expo-font` config plugin, so they're p
 plugins: [['expo-font', { fonts: ['./assets/fonts/Inter-Regular.ttf', './assets/fonts/Inter-SemiBold.ttf'] }]]
 ```
 
-Refer to them by their family name in the theme. Runtime loading with `useFonts` is for fonts downloaded later.
+The name a font is referred to by differs: iOS uses the font's internal name, Android the file name. Name each file after the font's internal name (`Inter-SemiBold.ttf` for `Inter-SemiBold`) so one `fontFamily` value works on both, put those names in the theme, and check text renders in the custom font on both platforms. Runtime loading with `useFonts` is for fonts downloaded later.
 
 ## Icons and splash
 

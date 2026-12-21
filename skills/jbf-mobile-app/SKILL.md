@@ -46,7 +46,7 @@ This step is done when the list is complete and the user has seen any new permis
 Make the change, then:
 
 1. `npx expo-doctor` passes (Expo projects).
-2. `npx expo prebuild --clean` succeeds when native folders are generated (don't commit its output unless the project commits native folders).
+2. `npx expo prebuild --clean` succeeds when native folders are generated. Check `.gitignore` covers `/ios` and `/android` in that case, so the output isn't committed.
 3. The development build compiles and launches on an iOS simulator and an Android emulator (`npx expo run:ios`, `npx expo run:android`, or the project's EAS development profile).
 4. The new capability works: the permission prompt appears with the right text, the deep link opens the right screen, the variable reaches the code.
 

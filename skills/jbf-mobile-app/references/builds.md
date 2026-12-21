@@ -12,7 +12,7 @@ Store submission, signing setup beyond what EAS manages, and CI pipelines are ou
 | `preview` | Testers | Internal distribution, release mode, the preview update channel |
 | `production` | The stores | Store distribution, auto-incremented build numbers, the production update channel |
 
-- Local builds: `npx expo run:ios` and `npx expo run:android` (development), or `eas build --local`.
+- Local builds: `npx expo run:ios` and `npx expo run:android` (development), or `eas build --local`, which builds on this machine but still needs an Expo account login.
 - Cloud builds: `eas build --profile <name> --platform <ios|android|all>`. These send the project to Expo's servers; confirm with the user before the first one, and before any production build.
 
 ## Over-the-air updates

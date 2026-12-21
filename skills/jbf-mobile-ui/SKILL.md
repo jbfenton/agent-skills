@@ -46,7 +46,7 @@ Read the reference for each part the screen uses:
 | Platform conventions | `references/platform.md` |
 | Labels, roles, focus, font scaling | `references/accessibility.md` |
 
-Every value comes from the theme. Every interactive element has an accessible label and a target of at least 44pt on iOS and 48dp on Android.
+Every value comes from the theme. Every interactive element has an accessible name (its visible text, or `accessibilityLabel`) and a target of at least 44pt on iOS and 48dp on Android.
 
 ## 4. Check
 
@@ -57,7 +57,7 @@ Follow `references/checks.md` on an iOS simulator and an Android emulator:
 - walk the screen with VoiceOver and TalkBack, or the accessibility inspectors
 - scroll long lists and run the gestures with the performance monitor on
 
-If neither a simulator nor an emulator is available, stop and tell the user the screen can't be checked yet. Ask whether to set one up or finish unverified. Tell the user to add `.design-review/` to `.gitignore`.
+If either the iOS simulator (it needs macOS and Xcode) or the Android emulator is missing, stop and tell the user which platform can't be checked yet. Ask whether to set it up or finish unverified. Tell the user to add `.design-review/` to `.gitignore`.
 
 Fix what fails and check again. Stop when everything passes, or after two fix rounds; then list what is still failing.
 

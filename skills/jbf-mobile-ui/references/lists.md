@@ -25,6 +25,7 @@ import { FlashList } from '@shopify/flash-list';
 - **Stable props.** No inline objects, arrays or arrow functions as item props: they change identity every render and defeat memoization. Define `renderItem` outside the component or with `useCallback`, pass IDs and one shared handler (`onPress(id)`), and hoist style objects into `StyleSheet.create`.
 - **Memoized items.** Wrap item components in `memo` when the React Compiler isn't in use. With the compiler, keep props primitive and stable so its memoization works.
 - **Images.** Use `expo-image` (or the project's image component) with a fixed size, a placeholder, and a source sized for the item, not the full-resolution original. Set `recyclingKey` to the item's ID so a recycled cell doesn't flash the previous image.
+- **Animation inside items.** A recycled item isn't remounted, so `entering` and `exiting` layout animations don't run (or run on the wrong item). Animate list changes with the list's own support, or key the animated part by the item's ID; check them in the scroll test.
 
 ## Scroll state
 

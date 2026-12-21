@@ -30,7 +30,7 @@ plugins: [
 
 - Ask at the moment the feature is used, after the screen explains why, never on launch.
 - Every permission has reason text that says what the user gets ("Scan receipts to attach them to an expense"), set through the plugin options or `ios.infoPlist`.
-- Handle every answer: granted, denied (show how to enable it in settings with `Linking.openSettings()`), and limited (iOS photos).
+- Handle every answer: granted, denied (show how to enable it in settings with `Linking.openSettings()`), and partial access to photos (iOS limited access, and Android 14's selected photos).
 - Request only the permissions the app uses; remove ones a library adds by default but the app doesn't need (`android.blockedPermissions`).
 
 ## Notifications
@@ -41,4 +41,4 @@ plugins: [
 
 ## Proving it
 
-After adding a capability: `npx expo-doctor`, a clean prebuild, a development build on both platforms, the permission prompt with its text on both, and the feature working on a simulator or a device (some capabilities, such as push and the camera, need a real device).
+After adding a capability: `npx expo-doctor`, a clean prebuild, a development build on both platforms, the permission prompt with its text on both, and the feature working on a simulator or a device (the camera needs a real device; the iOS simulator receives push notifications on Apple silicon Macs, and the Android emulator does with a Google Play image).

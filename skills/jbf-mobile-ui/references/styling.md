@@ -23,7 +23,7 @@
 ## Keyboard
 
 - Every screen with an input is checked with the keyboard open: the focused field and the submit action stay visible.
-- Use the project's keyboard library if it has one (`react-native-keyboard-controller` is common); otherwise `KeyboardAvoidingView` with `behavior="padding"` on iOS, and the app config's soft input mode on Android.
+- Use the project's keyboard library if it has one. Otherwise recommend `react-native-keyboard-controller`: on recent Android the app draws edge to edge, so the soft input mode no longer shrinks the screen and `KeyboardAvoidingView` behaves differently per platform. Without it, use `KeyboardAvoidingView` with `behavior="padding"` on both platforms and confirm on the emulator.
 - Long forms scroll, set `keyboardShouldPersistTaps="handled"` so taps on buttons register while the keyboard is open, and move to the next field with `returnKeyType="next"` and `onSubmitEditing`.
 - Inputs set `textContentType` (iOS) and `autoComplete` (both) so autofill and password managers work, plus the right `keyboardType` and `autoCapitalize`.
 

@@ -10,7 +10,7 @@ app/
   (app)/index.tsx          # home tab
   (app)/orders/index.tsx
   (app)/orders/[id].tsx    # /orders/123
-  settings.tsx             # presented as a modal from the root stack
+  settings.tsx             # a modal for signed-in users
   +not-found.tsx
 ```
 
@@ -28,6 +28,7 @@ Use protected routes: the router decides which routes exist from the auth state,
 <Stack>
   <Stack.Protected guard={isSignedIn}>
     <Stack.Screen name="(app)" />
+    <Stack.Screen name="settings" options={{ presentation: 'modal' }} />
   </Stack.Protected>
   <Stack.Protected guard={!isSignedIn}>
     <Stack.Screen name="(auth)/sign-in" />
@@ -35,6 +36,7 @@ Use protected routes: the router decides which routes exist from the auth state,
 </Stack>
 ```
 
+- A route outside every `Protected` group is always reachable, signed in or not. List each route under the guard it needs; only public screens (`+not-found`, legal pages) sit outside.
 - `Tabs.Protected` works the same way inside tabs. SDK 58 adds a `redirectTo` option; check the installed version.
 - Keep the splash screen up (`expo-splash-screen`) until the stored session is read, so signed-in users never see the sign-in screen flash.
 - Store session tokens in `expo-secure-store`.
@@ -48,7 +50,7 @@ Turn on typed routes (`experiments.typedRoutes` in the app config, or the defaul
 - Set `scheme` in the app config for `myapp://` links. Every route is then reachable by its path.
 - Universal links (iOS) and App Links (Android) need the domain's association files (`apple-app-site-association`, `assetlinks.json`) served by the website and the `associatedDomains` and `intentFilters` config. Plan the website change with the user.
 - Test each link from a cold start and from the background: `npx uri-scheme open "myapp://orders/123" --ios` and `--android`.
-- Links to signed-in screens while signed out land on sign-in, then continue to the target after sign-in.
+- Links to signed-in screens while signed out land on sign-in, then continue to the target after sign-in. The guard doesn't remember the target: save the incoming path (from `useURL` or the linking event) before sign-in and `router.replace` to it afterwards, validating it as above.
 
 ## React Navigation projects
 
