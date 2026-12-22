@@ -41,7 +41,13 @@ Then staleness is one command, with no rereading:
 git diff --stat 9c4e1d2..HEAD -- src/orders/service.ts src/orders/export.ts config/orders.yaml
 ```
 
-Empty output: the code hasn't changed since the doc was checked. Any output: reread those files, update the doc, and stamp the new commit and date. `stale-docs.sh` (beside this file) runs the check for every Markdown file with these two lines and lists the stale ones; copy it into the project's scripts. Offer it as a CI step or a scheduled job, and make it block merges only if the user agrees.
+Empty output: the code hasn't changed since the doc was checked. Any output: reread those files, update the doc, and stamp the new commit and date. To check every such doc:
+
+1. Find them: `rg -l '^> Describes: ' --glob '*.md' --glob '*.mdx'`.
+2. For each, read the commit and the paths from its header, and run `git diff --name-only <commit> -- <paths>` (this includes uncommitted edits). A commit git doesn't know, or a `Describes:` line with no paths, is a finding too.
+3. List the stale docs with the files that changed.
+
+If the user wants this in CI or on a schedule, write the check in the project's own scripting language with them, and make it block merges only if they agree.
 
 ## CI
 
