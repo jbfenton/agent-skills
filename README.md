@@ -65,10 +65,11 @@ Skill names follow `jbf-<area>-<name>`, so they sort together and don't clash wi
 |---|---|---|
 | Frontend | `jbf-ui-` | Web UI: direction, tokens, components, data, performance, layout, motion, audit, dashboards |
 | Mobile | `jbf-mobile-` | React Native and Expo apps |
+| APIs | `jbf-api-` | HTTP API contracts, services in Node, FastAPI and .NET, and MCP servers |
 | Databases | `jbf-db-` | Relational schemas, migrations and query performance |
 | Docs | `jbf-docs-` | Documents for people: writing, keeping them in sync with code, releases |
 
-Later areas (backend, infrastructure) get their own prefix in the same shape.
+Later areas (more of backend, infrastructure) get their own prefix in the same shape.
 
 1. Create `skills/jbf-<area>-<name>/SKILL.md` with `name` (the same as the folder) and `description` frontmatter.
 2. Add `./skills/<name>` to `plugins[0].skills` in `.claude-plugin/marketplace.json`.

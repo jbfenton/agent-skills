@@ -14,6 +14,9 @@
       "source": "./",
       "strict": false,
       "skills": [
+        "./skills/jbf-api-design",
+        "./skills/jbf-api-mcp",
+        "./skills/jbf-api-service",
         "./skills/jbf-db-performance",
         "./skills/jbf-db-schema",
         "./skills/jbf-docs-release",
