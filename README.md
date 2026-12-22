@@ -65,6 +65,7 @@ Skill names follow `jbf-<area>-<name>`, so they sort together and don't clash wi
 |---|---|---|
 | Frontend | `jbf-ui-` | Web UI: direction, tokens, components, data, performance, layout, motion, audit, dashboards |
 | Mobile | `jbf-mobile-` | React Native and Expo apps |
+| Docs | `jbf-docs-` | Documents for people: writing, keeping them in sync with code, releases |
 
 Later areas (backend, infrastructure) get their own prefix in the same shape.
 

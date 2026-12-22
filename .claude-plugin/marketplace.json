@@ -14,6 +14,9 @@
       "source": "./",
       "strict": false,
       "skills": [
+        "./skills/jbf-docs-release",
+        "./skills/jbf-docs-sync",
+        "./skills/jbf-docs-write",
         "./skills/jbf-mobile-app",
         "./skills/jbf-mobile-ui",
         "./skills/jbf-ui-audit",
